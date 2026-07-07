@@ -1,0 +1,28 @@
+# Dataset
+TRAIN_CSV = "data/train/emnist-byclass-train.csv"
+TEST_CSV = "data/test/emnist-byclass-test.csv"
+
+# Image
+IMAGE_SIZE = 28
+NUM_CLASSES = 36
+
+# Training
+BATCH_SIZE = 64
+EPOCHS = 20
+LEARNING_RATE = 0.001
+
+# Data Augmentation
+ROTATION_RANGE = 15
+WIDTH_SHIFT = 0.1
+HEIGHT_SHIFT = 0.1
+ZOOM_RANGE = 0.1
+
+# Optuna
+N_TRIALS = 20
+OPTUNA_TIMEOUT = None
+OPTUNA_SAMPLE_SIZE = 100000
+
+# CV2
+BLUR_KERNEL_SIZE = (5,5)
+DIALATION_KERNEL_SIZE = (3,3)
+DIALATION_ITERATIONS = 1
